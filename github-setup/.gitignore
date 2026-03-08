@@ -1,0 +1,33 @@
+# macOS
+.DS_Store
+._*
+
+# Secrets & credentials (NEVER commit these)
+*.env
+.env.*
+secrets/
+**/api-keys*
+
+# OpenClaw local configs (contain API keys & model endpoints)
+openclaw.json
+openclaw-mercury.json
+
+# Raw scraped content
+openclaw-docs-raw/
+solana-docs-raw/
+
+# Large binary files (consider Git LFS if needed)
+*.pptx
+
+# Node / Python
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
